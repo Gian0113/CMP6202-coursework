@@ -5,7 +5,7 @@ Creates a reproducible working sample from the full Craigslist vehicles dataset.
 Input : data/raw/vehicles.csv  (download from Kaggle, CC0 Public Domain)
 Output: data/processed/vehicles_sample.csv
 
-Why sample? The full file has ~426k rows; the module brief recommends 3,000-5,000.
+Why sample? The full file has ~295k rows; the module brief recommends 3,000-5,000.
 A fixed random seed means anyone can regenerate exactly the same sample.
 
 
