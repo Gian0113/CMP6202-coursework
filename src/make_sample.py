@@ -8,7 +8,7 @@ Output: data/processed/vehicles_sample.csv
 Why sample? The full file has ~426k rows; the module brief recommends 3,000-5,000.
 A fixed random seed means anyone can regenerate exactly the same sample.
 
-NOTE: This script was drafted with help from Claude (Anthropic) and reviewed/run by me.
+
 """
 from pathlib import Path
 import pandas as pd
